@@ -1,0 +1,7 @@
+{
+  "name": "PixelForge Pro",
+  "description": "A high-end pixel art transformer for images and videos. Convert your media into stunning retro aesthetics with adjustable resolution, color palettes, and AI-driven style suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
